@@ -89829,7 +89829,36 @@
           }
         }
       ]
+    },
+    {
+      "file": "20270102T001958Z.json",
+      "fetched_at": "2027-01-02T00:19:58.517724+00:00",
+      "movie_count": 1,
+      "movies": [
+        {
+          "title": "Karuppu",
+          "overall_stats": {
+            "sessions": 0,
+            "locations": 0,
+            "total_seats": 0,
+            "sold_seats": 0,
+            "available_seats": 0,
+            "occupancy_pct": 0.0,
+            "revenue": 0,
+            "dates_count": 0,
+            "village_sessions": 0,
+            "ec_sessions": 0,
+            "hoyts_sessions": 0,
+            "village_revenue": 0,
+            "ec_revenue": 0,
+            "hoyts_revenue": 0,
+            "ec_language_revenue": {
+              "Tamil": 0
+            }
+          }
+        }
+      ]
     }
   ],
-  "updated_at": "2027-01-01T18:37:00.914127+00:00"
+  "updated_at": "2027-01-02T00:19:58.517724+00:00"
 }
